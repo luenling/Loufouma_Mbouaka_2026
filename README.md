@@ -92,7 +92,7 @@ The notebook selects top hits in each search direction, with identity and covera
 
 - **RNA-seq raw reads:** ENA accession [PRJEB114241](https://www.ebi.ac.uk/ena/browser/view/PRJEB114241).
 - **Mass spectrometry data:** PRIDE / ProteomeXchange identifier [PXD067753](https://www.ebi.ac.uk/pride/archive/projects/PXD067753).
-- **Methods, experimental design and interpretation:** Loufouma-Mbouaka et al. (2026), *Multi-omics analyses reveal transcriptional and proteostatic regulation in Acanthamoeba castellanii upon contact with human corneal epithelial cells*.
+- **Methods, experimental design and interpretation:** Loufouma-Mbouaka et al. (2026), *Multi-omics analyses reveal transcriptional and proteomic remodeling in Acanthamoeba castellanii upon contact with human corneal epithelial cells*.
 
 This repository focuses on the computational analyses and annotations; it does not contain all raw data or experimental procedures, including microscopy and RT-qPCR methods. Please consult the manuscript when interpreting the results and cite the study if using this code or the associated datasets.
 
